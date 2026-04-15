@@ -100,7 +100,7 @@
 
 # 🩺 Gammal Tech Healthcare - Communication Templates
 
----
+
 
 ## 📩 Template 1: Welcome Journey Email
 
